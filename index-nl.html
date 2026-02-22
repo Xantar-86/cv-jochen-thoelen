@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jochen Thoelen | IT Professional & Developer</title>
+    <meta name="description" content="Professional CV and Portfolio of Jochen Thoelen - IT Infrastructure Specialist and Web Developer">
+    <link rel="stylesheet" href="css/styles.css?v=10">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">JT</span>
+            </a>
+            <button class="nav-toggle" aria-label="Navigatie wisselen">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#cv" class="nav-link">CV</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#ambitions" class="nav-link">Ambities</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="lang-switcher" title="Switch to English">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span class="lang-code">EN</span>
+                </a>
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-greeting">Hallo, ik ben</div>
+                <h1 class="hero-title">Jochen Thoelen</h1>
+                <div class="hero-subtitle">
+                    <span class="typing-text">Systeem- en Netwerkbeheerder</span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Gepassioneerd IT professional met meer dan 15 jaar ervaring in hardware, telecom en netwerken. 
+                    Momenteel volg ik de opleiding Systeem- en Netwerkbeheerder aan VDAB. 
+                    Met behulp van AI-tools kan ik ook moderne weboplossingen realiseren 
+                    zonder diepgaande programmeerkennis.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="fas fa-briefcase"></i> Bekijk Portfolio
+                    </a>
+                    <a href="cv/curriculum_vitae_Jochen_Thoelen.pdf" class="btn btn-secondary" download>
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:jochen_thoelen@telenet.be" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <i class="fas fa-user-tie hero-avatar"></i>
+                    <div class="floating-icons">
+                        <i class="fas fa-server" data-speed="0.5"></i>
+                        <i class="fas fa-code" data-speed="0.8"></i>
+                        <i class="fas fa-network-wired" data-speed="0.6"></i>
+                        <i class="fas fa-shield-alt" data-speed="0.9"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Over Mij</span>
+                <h2 class="section-title">Professionele Achtergrond</h2>
+                <p class="section-subtitle">Leer mijn expertise en passie voor technologie kennen</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Infrastructuur</h3>
+                    <p>Ruime ervaring met Windows Server omgevingen, Active Directory, en netwerkoplossingen. Sinds 2025 volg ik de opleiding Systeem- en Netwerkbeheer om mijn expertise verder uit te breiden.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Assistentie</h3>
+                    <p>Dankzij AI-tools kan ik moderne websites en applicaties bouwen zonder diepgaande programmeerkennis. Ik gebruik AI om responsive, gebruiksvriendelijke oplossingen te creëren.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <p>Security-first mindset met praktische ervaring in AGDLP principes, toegangscontroles, auditing mechanisms en compliance best practices uit mijn VDAB opleiding.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Automatisatie</h3>
+                    <p>Processen stroomlijnen door PowerShell scripting, Group Policy automation, en integratie met cloud services om efficiëntie en betrouwbaarheid te verbeteren.</p>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Jaar Ervaring</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Projecten Voltooid</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Commitment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Curriculum Vitae</span>
+                <h2 class="section-title">Werkervaring & Opleiding</h2>
+                <p class="section-subtitle">Mijn professionele reis en kwalificaties</p>
+            </div>
+            
+            <!-- Download CV Button -->
+            <div class="cv-download-wrapper">
+                <a href="cv/curriculum_vitae_Jochen_Thoelen.pdf" class="btn btn-primary btn-large" download>
+                    <i class="fas fa-file-pdf"></i>
+                    <span>Download Volledig CV</span>
+                    <small>PDF formaat</small>
+                </a>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- Education 1: Current -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker marker-education">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025 - Heden</div>
+                        <h3 class="timeline-title">Systeem & Netwerkbeheer</h3>
+                        <h4 class="timeline-company">VDAB, Genk</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Opleiding tot Systeem- en Netwerkbeheerder</li>
+                            <li>Windows Server configuratie en beheer</li>
+                            <li>Azure cloud fundamentals en implementatie</li>
+                            <li>CCNA networking principes en praktijk</li>
+                            <li>Microsoft 365 beheer en Powershell scripting</li>
+                            <li>VMware virtualisatie en ITIL processen</li>
+                            <li>Linux basisbeheer</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Windows Server</span>
+                            <span class="tag">Azure</span>
+                            <span class="tag">CCNA</span>
+                            <span class="tag">PowerShell</span>
+                            <span class="tag">VMware</span>
+                            <span class="tag">ITIL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 1: ICT Field Engineer -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2024</div>
+                        <h3 class="timeline-title">ICT Field Engineer</h3>
+                        <h4 class="timeline-company">Unit-t, Mechelen</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Gecertificeerd Field Service Engineer ICT voor Dell en HP</li>
+                            <li>Herstellingen, upgrades en modificaties van desktops, laptops en servers in B2B-omgeving</li>
+                            <li>Installatie en configuratie van informatica-uitrusting</li>
+                            <li>Hardware troubleshooting en onderhoud op locatie bij klanten</li>
+                            <li>Technische ondersteuning en klantgerichte service</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Hardware</span>
+                            <span class="tag">Dell</span>
+                            <span class="tag">HP</span>
+                            <span class="tag">B2B Support</span>
+                            <span class="tag">Field Service</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2: Zelfstandige -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 2023</div>
+                        <h3 class="timeline-title">Zelfstandige in Bijberoep</h3>
+                        <h4 class="timeline-company">JT-computers, Linkhout</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Verkoop en herstellingen van laptops, pc's en accessoires</li>
+                            <li>Webdesign en kleine webprojecten voor lokale klanten</li>
+                            <li>IT-consultancy en technisch advies voor particulieren en KMO's</li>
+                            <li>Opbouwen van klantenrelaties en ondernemersvaardigheden</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Ondernemerschap</span>
+                            <span class="tag">Webdesign</span>
+                            <span class="tag">IT Support</span>
+                            <span class="tag">Klantenservice</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 3: Telecom Engineer -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2011 - 2019</div>
+                        <h3 class="timeline-title">Telecom Engineer</h3>
+                        <h4 class="timeline-company">Janssens Field Services, Antwerpen</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Telecom engineer Proximus bij particulieren</li>
+                            <li>Telecom engineer Proximus ProfMarket: professionele installaties</li>
+                            <li>VoIP-installaties en configuratie</li>
+                            <li>Installatie van Cisco routers en One Access routers</li>
+                            <li>Netwerkconfiguratie en troubleshooting</li>
+                            <li>Breedband internet en telefonie oplossingen</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Telecom</span>
+                            <span class="tag">VoIP</span>
+                            <span class="tag">Cisco</span>
+                            <span class="tag">Netwerken</span>
+                            <span class="tag">Proximus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 2: SharePoint -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker marker-education">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2011</div>
+                        <h3 class="timeline-title">SharePoint Administrator</h3>
+                        <h4 class="timeline-company">Multimedi, Lummen</h4>
+                        <div class="timeline-image">
+                            <i class="fab fa-microsoft"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Opleiding tot SharePoint Administrator</li>
+                            <li>SharePoint configuratie en beheer</li>
+                            <li>Windows OS diepgaande kennis</li>
+                            <li>SQL Server beheer en database concepten</li>
+                            <li>Systeemtools en beheertools</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">SharePoint</span>
+                            <span class="tag">Windows OS</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">System Administration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 4: PABX/Healthcare IT -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2008 - 2011</div>
+                        <h3 class="timeline-title">PABX / Healthcare IT & Telecom</h3>
+                        <h4 class="timeline-company">Essec-BNS, Paal-Beringen</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Installatie van telefooncentrales: Alcatel OXO/OXE en Forum centrales Proximus</li>
+                            <li>Installatie van verpleegoproepsystemen in zorginstellingen</li>
+                            <li>Healthcare IT infrastructuur en ondersteuning</li>
+                            <li>Technische implementatie en klantenopleiding</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">PABX</span>
+                            <span class="tag">Alcatel</span>
+                            <span class="tag">Healthcare IT</span>
+                            <span class="tag">Telefonie</span>
+                            <span class="tag">Zorgsector</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="skills-section">
+                <h3 class="skills-title">Technische Vaardigheden</h3>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4><i class="fas fa-server"></i> Infrastructuur</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Windows Server</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Active Directory</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Group Policy</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">DNS / DHCP</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-robot"></i> AI-Assistentie & Webdesign</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Werken met AI-tools (Claude, ChatGPT)</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Websites bouwen met AI-hulp</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">API Integratie (met AI-ondersteuning)</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">HTML / CSS basis</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-database"></i> Cloud & Gegevens</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Supabase</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Google Cloud APIs</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">OneDrive Integration</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Database Design</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-shield-alt"></i> Security</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">AGDLP / Access Control</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">NTFS / Share Permissions</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Security Auditing</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Best Practices</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Uitgelichte Projecten</h2>
+                <p class="section-subtitle">Een selectie van mijn technische projecten en expertise</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1: Active Directory -->
+                <div class="portfolio-card featured">
+                    <div class="portfolio-image">
+                        <div class="portfolio-icon-wrapper">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <a href="https://xantar-86.github.io/jochen-thoelen.github.io/ad-electro/" target="_blank" rel="noopener" class="portfolio-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-tags">
+                            <span class="tag">Infrastructuur</span>
+                            <span class="tag">Windows Server</span>
+                            <span class="tag">Security</span>
+                        </div>
+                        <h3 class="portfolio-title">Active Directory & Windows Server – Electro</h3>
+                        <p class="portfolio-description">
+                            Een realistische Active Directory omgeving voor een fictieve KMO, die enterprise-grade 
+                            infrastructuur design toont met focus op structuur, security, schaalbaarheid en beheerbaarheid.
+                            Dit project is onderdeel van mijn VDAB opleiding.
+                        </p>
+                        <div class="portfolio-features">
+                            <h4>Belangrijkste onderdelen:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Logische OU structuur per afdeling</li>
+                                <li><i class="fas fa-check"></i> AGDLP model voor toegangsbeheer</li>
+                                <li><i class="fas fa-check"></i> Access-Based Enumeration voor file shares</li>
+                                <li><i class="fas fa-check"></i> Uitgebreide Group Policy configuratie</li>
+                                <li><i class="fas fa-check"></i> File system auditing en logging</li>
+                            </ul>
+                        </div>
+                        <div class="portfolio-tech">
+                            <span>Windows Server</span>
+                            <span>Active Directory</span>
+                            <span>GPO</span>
+                            <span>NTFS</span>
+                            <span>RSAT</span>
+                        </div>
+                        <a href="https://xantar-86.github.io/jochen-thoelen.github.io/ad-electro/" target="_blank" rel="noopener" class="btn btn-outline">
+                            Bekijk Project <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Botje Family Hub -->
+                <div class="portfolio-card featured">
+                    <div class="portfolio-image">
+                        <div class="portfolio-icon-wrapper portfolio-icon-blue">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <a href="https://xantar-86.github.io/jochen-thoelen.github.io/botje-familyhub/" target="_blank" rel="noopener" class="portfolio-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-tags">
+                            <span class="tag">AI-Assistentie</span>
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Web Applicatie</span>
+                        </div>
+                        <h3 class="portfolio-title">Botje / Family Hub</h3>
+                        <p class="portfolio-description">
+                            Een uitgebreide webapplicatie voor gezinsplanning en automatisatie, volledig gebouwd 
+                            met behulp van AI-tools. Dit toont aan dat ik met AI-ondersteuning complexe applicaties 
+                            kan realiseren zonder diepgaande programmeerkennis.
+                        </p>
+                        <div class="portfolio-features">
+                            <h4>Wat ik met AI heb gerealiseerd:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Complete webapp gebouwd met AI-tools</li>
+                                <li><i class="fas fa-check"></i> Next.js applicatie met modulaire architectuur</li>
+                                <li><i class="fas fa-check"></i> Supabase backend met authenticatie</li>
+                                <li><i class="fas fa-check"></i> Google Calendar API integratie</li>
+                                <li><i class="fas fa-check"></i> OneDrive bestandsbeheer</li>
+                                <li><i class="fas fa-check"></i> Boodschappenlijsten met QR-code ondersteuning</li>
+                                <li><i class="fas fa-check"></i> Dark/Light mode ondersteuning</li>
+                            </ul>
+                        </div>
+                        <div class="portfolio-tech">
+                            <span>Next.js</span>
+                            <span>Supabase</span>
+                            <span>Google API</span>
+                            <span>OneDrive</span>
+                            <span>AI-Tools</span>
+                        </div>
+                        <a href="https://xantar-86.github.io/jochen-thoelen.github.io/botje-familyhub/" target="_blank" rel="noopener" class="btn btn-outline">
+                            Bekijk Project <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Projects -->
+            <div class="additional-projects">
+                <h3 class="subsection-title">Ander Werk</h3>
+                <div class="mini-projects">
+                    <div class="mini-project">
+                        <div class="mini-project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>Proces Automatisatie</h4>
+                        <p>PowerShell scripts voor geautomatiseerde systeembeheer taken, user provisioning en rapportage.</p>
+                        <span class="mini-project-tag">PowerShell</span>
+                    </div>
+                    <div class="mini-project">
+                        <div class="mini-project-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Responsive Webdesign</h4>
+                        <p>Mobile-first web interfaces met focus op gebruiksvriendelijkheid voor niet-technische gebruikers.</p>
+                        <span class="mini-project-tag">CSS / UI</span>
+                    </div>
+                    <div class="mini-project">
+                        <div class="mini-project-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Cloud Integratie</h4>
+                        <p>Integratieprojecten die on-premise infrastructuur verbinden met cloud services en APIs.</p>
+                        <span class="mini-project-tag">Cloud</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambitions Section -->
+    <section id="ambitions" class="ambitions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Toekomstvisie</span>
+                <h2 class="section-title">Carrière Ambities</h2>
+                <p class="section-subtitle">Waar ik naartoe werk en wat mij drijft</p>
+            </div>
+
+            <div class="ambitions-content">
+                <div class="ambition-intro">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="ambition-quote">
+                        Toegewijd aan continue groei in de IT-sector, waar ik mijn infrastructuur expertise 
+                        combineer met moderne webontwikkeling om veilige, schaalbare oplossingen te leveren.
+                    </p>
+                </div>
+
+                <div class="ambitions-grid">
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Professionele Groei</h3>
+                        <p>Ik zoek opportuniteiten om mijn expertise verder uit te breiden in enterprise IT-omgevingen, 
+                        met steeds complexere infrastructuur- en ontwikkelingsuitdagingen die 
+                        mijn technische capaciteiten naar een hoger niveau tillen.</p>
+                        <ul class="ambition-points">
+                            <li>Enterprise-scale infrastructuur projecten</li>
+                            <li>Cloud architectuur en migratie</li>
+                            <li>Automatisatie met PowerShell en AI-tools</li>
+                        </ul>
+                    </div>
+
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Samenwerking</h3>
+                        <p>Gedreven om te werken in progressieve teams waar kennisdeling en 
+                        collaboratief probleemoplossen leiden tot innovatieve oplossingen. Ik waardeer duidelijke 
+                        communicatie en gestructureerde aanpakken voor projectopstelling.</p>
+                        <ul class="ambition-points">
+                            <li>Agile team omgevingen</li>
+                            <li>Cross-functionele samenwerking</li>
+                            <li>Mentorschap en kennisdeling</li>
+                        </ul>
+                    </div>
+
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovatie</h3>
+                        <p>Gepassioneerd om aan de voorhoede van technologische trends te blijven terwijl ik 
+                        een praktische, security-first mindset behoud. Geïnteresseerd in projecten die 
+                        infrastructuur betrouwbaarheid combineren met moderne ontwikkelingsagiliteit.</p>
+                        <ul class="ambition-points">
+                            <li>Moderne infrastructuur automatisatie</li>
+                            <li>Werken met AI-tools voor automatisatie</li>
+                            <li>Security best practices</li>
+                        </ul>
+                    </div>
+
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Work-Life Balance</h3>
+                        <p>Woonachtig in Linkhout-Lummen, waardeer ik flexibiliteit en zoek kansen die 
+                        zowel professionele excellentie als persoonlijk welzijn mogelijk maken. Open voor 
+                        hybride en remote werken.</p>
+                        <ul class="ambition-points">
+                            <li>Flexibele werkregelingen</li>
+                            <li>Tijd voor continue ontwikkeling</li>
+                            <li>Zinvolle projecten</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ambition-summary">
+                    <h3>Op Zoek Naar Kansen In:</h3>
+                    <div class="opportunity-tags">
+                        <span class="opp-tag"><i class="fas fa-server"></i> Systeembeheer</span>
+                        <span class="opp-tag"><i class="fas fa-network-wired"></i> Infrastructuur Engineering</span>
+                        <span class="opp-tag"><i class="fas fa-cloud"></i> Cloud Oplossingen</span>
+                        <span class="opp-tag"><i class="fas fa-shield-alt"></i> IT Security</span>
+                        <span class="opp-tag"><i class="fas fa-headset"></i> Service Desk</span>
+                        <span class="opp-tag"><i class="fas fa-code"></i> Webdesign (met AI-tools)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Neem Contact Op</h2>
+                <p class="section-subtitle">Laten we mogelijkheden bespreken of gewoon kennismaken</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contactgegevens</h3>
+                    <p class="contact-intro">
+                        Ik sta altijd open voor nieuwe opportuniteiten, interessante projecten, 
+                        of gewoon een gesprek over technologie. Aarzel niet om contact op te nemen!
+                    </p>
+
+                    <div class="contact-items">
+                        <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener" class="contact-item contact-linkedin">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">Neem contact op</span>
+                            </div>
+                            <i class="fas fa-external-link-alt contact-arrow"></i>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Locatie</span>
+                                <span class="contact-value">Linkhout-Lummen, België</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-birthday-cake"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Geboortedatum</span>
+                                <span class="contact-value">10 April 1986</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-flag"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Nationaliteit</span>
+                                <span class="contact-value">Belg</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-availability">
+                        <div class="availability-status">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Open voor nieuwe opportuniteiten</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/xdkazwey" method="POST">
+                        <h3>Stuur een Bericht</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Naam</label>
+                                <input type="text" id="name" name="name" required placeholder="Uw naam">
+                                <i class="fas fa-user form-icon"></i>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="uw@email.com">
+                                <i class="fas fa-envelope form-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Onderwerp</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Waar gaat dit over?">
+                            <i class="fas fa-tag form-icon"></i>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Bericht</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Uw bericht..."></textarea>
+                            <i class="fas fa-comment form-icon"></i>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Verstuur Bericht</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fas fa-info-circle"></i>
+                            U kunt mij ook direct bereiken via <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener">LinkedIn</a> voor een snellere reactie.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">JT</span>
+                    <p>Jochen Thoelen</p>
+                    <span class="footer-tagline">IT Infrastructure Specialist</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">Over</a>
+                    <a href="#cv">CV</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#ambitions">Ambities</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jochen Thoelen. All rights reserved.</p>
+                <p>Designed and built with <i class="fas fa-heart"></i> and lots of <i class="fas fa-coffee"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Terug naar boven">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span class="toast-message">Bericht succesvol verstuurd!</span>
+    </div>
+
+    <script src="js/main.js?v=10"></script>
+</body>
+</html>

@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jochen Thoelen | IT Infrastructure Specialist</title>
+    <meta name="description" content="Professional CV and Portfolio of Jochen Thoelen - IT Infrastructure Specialist with 15+ years of experience in hardware, telecom and networking">
+    <link rel="stylesheet" href="css/styles.css?v=16">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">JT</span>
+            </a>
+            <button class="nav-toggle" aria-label="Navigatie wisselen">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#cv" class="nav-link">CV</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#ambitions" class="nav-link">Ambities</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="lang-switcher" title="Schakel naar Nederlands">
+                    <i class="fas fa-globe lang-icon"></i>
+                    <span class="lang-code">NL</span>
+                </a>
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-greeting">Hello, I'm</div>
+                <h1 class="hero-title">Jochen Thoelen</h1>
+                <div class="hero-subtitle">
+                    <span class="typing-text">Systeem- en Netwerkbeheerder</span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Passionate IT professional with over 15 years of experience in hardware, telecom and networking. 
+                    Recently graduated as System and Network Administrator from VDAB. 
+                    Currently seeking a new challenge where I can apply my expertise in infrastructure and IT management.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="fas fa-briefcase"></i> View Portfolio
+                    </a>
+                    <a href="cv/curriculum_vitae_Jochen_Thoelen.pdf" class="btn btn-secondary" download>
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:jochen_thoelen@telenet.be" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <i class="fas fa-user-tie hero-avatar"></i>
+                    <div class="floating-icons">
+                        <i class="fas fa-server" data-speed="0.5"></i>
+                        <i class="fas fa-code" data-speed="0.8"></i>
+                        <i class="fas fa-network-wired" data-speed="0.6"></i>
+                        <i class="fas fa-shield-alt" data-speed="0.9"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Professional Background</h2>
+                <p class="section-subtitle">Get to know my expertise and passion for technology</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Infrastructure</h3>
+                    <p>Extensive experience with Windows Server environments, Active Directory, and network solutions. Since 2025, I've been pursuing the System and Network Administrator training to further expand my expertise.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Assistance</h3>
+                    <p>Thanks to AI tools, I can build modern websites and applications without in-depth programming knowledge. I use AI to create responsive, user-friendly solutions.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <p>Security-first mindset with practical experience in AGDLP principles, access controls, auditing mechanisms, and compliance best practices from my VDAB training.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Automation</h3>
+                    <p>Streamlining processes through PowerShell scripting, Group Policy automation, and integration with cloud services to improve efficiency and reliability.</p>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Commitment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Curriculum Vitae</span>
+                <h2 class="section-title">Work Experience & Education</h2>
+                <p class="section-subtitle">My professional journey and qualifications</p>
+            </div>
+            
+            <!-- Download CV Button -->
+            <div class="cv-download-wrapper">
+                <a href="cv/curriculum_vitae_Jochen_Thoelen.pdf" class="btn btn-primary btn-large" download>
+                    <i class="fas fa-file-pdf"></i>
+                    <span>Download Full CV</span>
+                    <small>PDF format</small>
+                </a>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- Education 1: Current -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker marker-education">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2025 - 2026</div>
+                        <h3 class="timeline-title">System & Network Administration</h3>
+                        <h4 class="timeline-company">VDAB, Genk</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Training to become System and Network Administrator - <strong>Completed</strong></li>
+                            <li>Windows Server configuration and management</li>
+                            <li>Azure cloud fundamentals and implementation</li>
+                            <li>CCNA networking principles and practice</li>
+                            <li>Microsoft 365 administration and PowerShell scripting</li>
+                            <li>VMware virtualization and ITIL processes</li>
+                            <li>Linux basic administration</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Windows Server</span>
+                            <span class="tag">Azure</span>
+                            <span class="tag">CCNA</span>
+                            <span class="tag">PowerShell</span>
+                            <span class="tag">VMware</span>
+                            <span class="tag">ITIL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 1: ICT Field Engineer -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2024</div>
+                        <h3 class="timeline-title">ICT Field Engineer</h3>
+                        <h4 class="timeline-company">Unit-t, Mechelen</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Certified Field Service Engineer ICT for Dell and HP</li>
+                            <li>Repairs, upgrades and modifications of desktops, laptops and servers in B2B environment</li>
+                            <li>Installation and configuration of IT equipment</li>
+                            <li>Hardware troubleshooting and maintenance on-site at customers</li>
+                            <li>Technical support and customer-oriented service</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Hardware</span>
+                            <span class="tag">Dell</span>
+                            <span class="tag">HP</span>
+                            <span class="tag">B2B Support</span>
+                            <span class="tag">Field Service</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2: Self-employed -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 2023</div>
+                        <h3 class="timeline-title">Self-employed as Side Business</h3>
+                        <h4 class="timeline-company">JT-computers, Linkhout</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Sales and repairs of laptops, PCs and accessories</li>
+                            <li>Web design and small web projects for local clients</li>
+                            <li>IT consultancy and technical advice for individuals and SMEs</li>
+                            <li>Building customer relationships and entrepreneurial skills</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Entrepreneurship</span>
+                            <span class="tag">Web Design</span>
+                            <span class="tag">IT Support</span>
+                            <span class="tag">Customer Service</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 3: Telecom Engineer -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2011 - 2019</div>
+                        <h3 class="timeline-title">Telecom Engineer</h3>
+                        <h4 class="timeline-company">Janssens Field Services, Antwerp</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Telecom engineer Proximus for residential customers</li>
+                            <li>Telecom engineer Proximus ProfMarket: professional installations</li>
+                            <li>VoIP installations and configuration</li>
+                            <li>Installation of Cisco routers and One Access routers</li>
+                            <li>Network configuration and troubleshooting</li>
+                            <li>Broadband internet and telephony solutions</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Telecom</span>
+                            <span class="tag">VoIP</span>
+                            <span class="tag">Cisco</span>
+                            <span class="tag">Networking</span>
+                            <span class="tag">Proximus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education 2: SharePoint -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker marker-education">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2011</div>
+                        <h3 class="timeline-title">SharePoint Administrator</h3>
+                        <h4 class="timeline-company">Multimedi, Lummen</h4>
+                        <div class="timeline-image">
+                            <i class="fab fa-microsoft"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Training to become SharePoint Administrator</li>
+                            <li>SharePoint configuration and management</li>
+                            <li>In-depth Windows OS knowledge</li>
+                            <li>SQL Server management and database concepts</li>
+                            <li>System tools and management tools</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">SharePoint</span>
+                            <span class="tag">Windows OS</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">System Administration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 4: PABX/Healthcare IT -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2008 - 2011</div>
+                        <h3 class="timeline-title">PABX / Healthcare IT & Telecom</h3>
+                        <h4 class="timeline-company">Essec-BNS, Paal-Beringen</h4>
+                        <div class="timeline-image">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Installation of telephone exchanges: Alcatel OXO/OXE and Forum exchanges Proximus</li>
+                            <li>Installation of nurse call systems in healthcare facilities</li>
+                            <li>Healthcare IT infrastructure and support</li>
+                            <li>Technical implementation and customer training</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">PABX</span>
+                            <span class="tag">Alcatel</span>
+                            <span class="tag">Healthcare IT</span>
+                            <span class="tag">Telephony</span>
+                            <span class="tag">Healthcare Sector</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="skills-section">
+                <h3 class="skills-title">Technical Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4><i class="fas fa-server"></i> Infrastructure</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Windows Server</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Active Directory</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Group Policy</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">DNS / DHCP</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-robot"></i> AI Assistance & Web Design</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Working with AI tools (Claude, ChatGPT)</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Building websites with AI assistance</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">API Integration (with AI support)</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">HTML / CSS basics</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-database"></i> Cloud & Data</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">Supabase</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Google Cloud APIs</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">OneDrive Integration</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Database Design</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4><i class="fas fa-shield-alt"></i> Security</h4>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span class="skill-name">AGDLP / Access Control</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">NTFS / Share Permissions</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Security Auditing</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Best Practices</span>
+                                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A selection of my technical projects and expertise</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1: Active Directory -->
+                <div class="portfolio-card featured">
+                    <div class="portfolio-image">
+                        <div class="portfolio-icon-wrapper">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <a href="https://xantar-86.github.io/jochen-thoelen.github.io/ad-electro/" target="_blank" rel="noopener" class="portfolio-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-tags">
+                            <span class="tag">Infrastructure</span>
+                            <span class="tag">Windows Server</span>
+                            <span class="tag">Security</span>
+                        </div>
+                        <h3 class="portfolio-title">Active Directory & Windows Server – Electro</h3>
+                        <p class="portfolio-description">
+                            A realistic Active Directory environment for a fictional SME, demonstrating enterprise-grade 
+                            infrastructure design with focus on structure, security, scalability and manageability.
+                            This project is part of my VDAB training.
+                        </p>
+                        <div class="portfolio-features">
+                            <h4>Key Components:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Logical OU structure per department</li>
+                                <li><i class="fas fa-check"></i> AGDLP model for access management</li>
+                                <li><i class="fas fa-check"></i> Access-Based Enumeration for file shares</li>
+                                <li><i class="fas fa-check"></i> Comprehensive Group Policy configuration</li>
+                                <li><i class="fas fa-check"></i> File system auditing and logging</li>
+                            </ul>
+                        </div>
+                        <div class="portfolio-tech">
+                            <span>Windows Server</span>
+                            <span>Active Directory</span>
+                            <span>GPO</span>
+                            <span>NTFS</span>
+                            <span>RSAT</span>
+                        </div>
+                        <a href="https://xantar-86.github.io/jochen-thoelen.github.io/ad-electro/" target="_blank" rel="noopener" class="btn btn-outline">
+                            View Project <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Botje Family Hub -->
+                <div class="portfolio-card featured">
+                    <div class="portfolio-image">
+                        <div class="portfolio-icon-wrapper portfolio-icon-blue">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <a href="https://xantar-86.github.io/jochen-thoelen.github.io/botje-familyhub/" target="_blank" rel="noopener" class="portfolio-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-tags">
+                            <span class="tag">AI Assistance</span>
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Web Application</span>
+                        </div>
+                        <h3 class="portfolio-title">Botje / Family Hub</h3>
+                        <p class="portfolio-description">
+                            A comprehensive web application for family planning and automation, fully built 
+                            using AI tools. This demonstrates that I can realize complex applications with AI assistance 
+                            without in-depth programming knowledge.
+                        </p>
+                        <div class="portfolio-features">
+                            <h4>What I achieved with AI:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Complete webapp built with AI tools</li>
+                                <li><i class="fas fa-check"></i> Next.js application with modular architecture</li>
+                                <li><i class="fas fa-check"></i> Supabase backend with authentication</li>
+                                <li><i class="fas fa-check"></i> Google Calendar API integration</li>
+                                <li><i class="fas fa-check"></i> OneDrive file management</li>
+                                <li><i class="fas fa-check"></i> Shopping lists with QR code support</li>
+                                <li><i class="fas fa-check"></i> Dark/Light mode support</li>
+                            </ul>
+                        </div>
+                        <div class="portfolio-tech">
+                            <span>Next.js</span>
+                            <span>Supabase</span>
+                            <span>Google API</span>
+                            <span>OneDrive</span>
+                            <span>AI Tools</span>
+                        </div>
+                        <a href="https://xantar-86.github.io/jochen-thoelen.github.io/botje-familyhub/" target="_blank" rel="noopener" class="btn btn-outline">
+                            View Project <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Projects -->
+            <div class="additional-projects">
+                <h3 class="subsection-title">Other Work</h3>
+                <div class="mini-projects">
+                    <div class="mini-project">
+                        <div class="mini-project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>Process Automation</h4>
+                        <p>PowerShell scripts for automated system administration tasks, user provisioning and reporting.</p>
+                        <span class="mini-project-tag">PowerShell</span>
+                    </div>
+                    <div class="mini-project">
+                        <div class="mini-project-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Responsive Web Design</h4>
+                        <p>Mobile-first web interfaces with focus on usability for non-technical users.</p>
+                        <span class="mini-project-tag">CSS / UI</span>
+                    </div>
+                    <div class="mini-project">
+                        <div class="mini-project-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Cloud Integration</h4>
+                        <p>Integration projects connecting on-premises infrastructure with cloud services and APIs.</p>
+                        <span class="mini-project-tag">Cloud</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambitions Section -->
+    <section id="ambitions" class="ambitions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Future Vision</span>
+                <h2 class="section-title">Career Ambitions</h2>
+                <p class="section-subtitle">Where I'm headed and what drives me</p>
+            </div>
+
+            <div class="ambitions-content">
+                <div class="ambition-intro">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="ambition-quote">
+                        Committed to continuous growth in the IT sector, where I combine my infrastructure expertise 
+                        with modern web development to deliver secure, scalable solutions.
+                    </p>
+                </div>
+
+                <div class="ambitions-grid">
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Professional Growth</h3>
+                        <p>I'm looking for opportunities to further expand my expertise in enterprise IT environments, 
+                        with increasingly complex infrastructure and development challenges that 
+                        take my technical capabilities to the next level.</p>
+                        <ul class="ambition-points">
+                            <li>Enterprise-scale infrastructure projects</li>
+                            <li>Cloud architecture and migration</li>
+                            <li>Automation with PowerShell and AI tools</li>
+                        </ul>
+                    </div>
+
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Collaboration</h3>
+                        <p>Driven to work in progressive teams where knowledge sharing and 
+                        collaborative problem solving lead to innovative solutions. I value clear 
+                        communication and structured approaches to project delivery.</p>
+                        <ul class="ambition-points">
+                            <li>Agile team environments</li>
+                            <li>Cross-functional collaboration</li>
+                            <li>Mentorship and knowledge sharing</li>
+                        </ul>
+                    </div>
+
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation</h3>
+                        <p>Passionate about staying at the forefront of technological trends while maintaining 
+                        a practical, security-first mindset. Interested in projects that 
+                        combine infrastructure reliability with modern development agility.</p>
+                        <ul class="ambition-points">
+                            <li>Modern infrastructure automation</li>
+                            <li>Working with AI tools for automation</li>
+                            <li>Security best practices</li>
+                        </ul>
+                    </div>
+
+                    <div class="ambition-card">
+                        <div class="ambition-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Work-Life Balance</h3>
+                        <p>Living in Linkhout-Lummen, I value flexibility and seek opportunities that 
+                        enable both professional excellence and personal well-being. Open to 
+                        hybrid and remote work.</p>
+                        <ul class="ambition-points">
+                            <li>Flexible working arrangements</li>
+                            <li>Time for continuous development</li>
+                            <li>Meaningful projects</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ambition-summary">
+                    <h3>Looking for Opportunities In:</h3>
+                    <div class="opportunity-tags">
+                        <span class="opp-tag"><i class="fas fa-server"></i> System Administration</span>
+                        <span class="opp-tag"><i class="fas fa-network-wired"></i> Infrastructure Engineering</span>
+                        <span class="opp-tag"><i class="fas fa-cloud"></i> Cloud Solutions</span>
+                        <span class="opp-tag"><i class="fas fa-shield-alt"></i> IT Security</span>
+                        <span class="opp-tag"><i class="fas fa-headset"></i> Service Desk</span>
+                        <span class="opp-tag"><i class="fas fa-code"></i> Web Design (with AI tools)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss opportunities or just get acquainted</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p class="contact-intro">
+                        I'm always open to new opportunities, interesting projects, 
+                        or just a conversation about technology. Feel free to reach out!
+                    </p>
+
+                    <div class="contact-items">
+                        <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener" class="contact-item contact-linkedin">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">Connect with me</span>
+                            </div>
+                            <i class="fas fa-external-link-alt contact-arrow"></i>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Linkhout-Lummen, Belgium</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-birthday-cake"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Date of Birth</span>
+                                <span class="contact-value">April 10, 1986</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-flag"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Nationality</span>
+                                <span class="contact-value">Belgian</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-availability">
+                        <div class="availability-status">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Open to new opportunities</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mwvnkgon" method="POST">
+                        <h3>Send a Message</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name">
+                                <i class="fas fa-user form-icon"></i>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                                <i class="fas fa-envelope form-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="What is this about?">
+                            <i class="fas fa-tag form-icon"></i>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+                            <i class="fas fa-comment form-icon"></i>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fas fa-info-circle"></i>
+                            You can also reach me directly on <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener">LinkedIn</a> for a quicker response.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">JT</span>
+                    <p>Jochen Thoelen</p>
+                    <span class="footer-tagline">IT Infrastructure Specialist</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#cv">CV</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#ambitions">Ambitions</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/jochen-thoelen-b83106189" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jochen Thoelen. All rights reserved.</p>
+                <p>Designed and built with <i class="fas fa-heart"></i> and lots of <i class="fas fa-coffee"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span class="toast-message">Message sent successfully!</span>
+    </div>
+
+    <script src="js/main.js?v=16"></script>
+</body>
+</html>

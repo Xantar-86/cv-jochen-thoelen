@@ -1,0 +1,5 @@
+# Redirect root to Dutch version
+/ /index-nl.html 301
+
+# Keep English version accessible
+/en /index.html 200
