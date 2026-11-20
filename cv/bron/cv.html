@@ -4,197 +4,220 @@
 <meta charset="utf-8">
 <title>Curriculum vitae Jochen Thoelen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
 <style>
   @page { size: A4; margin: 0; }
-  :root { --blauw: #1784e8; --tekst: #4a4a4a; --donker: #2b2b2b; --lijn: #c9c9c9; --grijs: #f2f2f2; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 210mm; height: 297mm; background: #fff; }
-  body { font-family: 'Poppins', sans-serif; color: var(--tekst); font-size: 8.2pt; line-height: 1.36;
-         -webkit-print-color-adjust: exact; print-color-adjust: exact; overflow: hidden; }
+  :root{
+    --bg:#05080f; --panel:rgba(17,24,38,.75); --edge:rgba(148,178,220,.16);
+    --text:#edf2fa; --soft:#a9b8cd; --quiet:#73849d;
+    --a1:#4fe0ff; --amid:#5aa8ff; --a2:#b45cff; --ok:#5fe0a8; --warn:#ffc074;
+    --grad:linear-gradient(100deg,var(--a1),var(--amid) 50%,var(--a2));
+    --display:"Segoe UI Variable Display","Inter","Segoe UI",system-ui,sans-serif;
+    --body:"Segoe UI Variable Text","Inter","Segoe UI",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:210mm;height:297mm;background:var(--bg)}
+  body{font:7.9pt/1.42 var(--body);color:var(--text);overflow:hidden;position:relative;
+       -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
-  /* Kop */
-  .kop { display: grid; grid-template-columns: 1fr 34mm; gap: 7mm; padding: 9mm 11mm 4mm 13mm; }
-  h1 { font-weight: 300; font-size: 27pt; color: #555; letter-spacing: .5px; line-height: 1.1; }
-  h1 span { color: var(--blauw); font-weight: 400; }
-  .doel-titel { display: flex; align-items: center; gap: 3mm; margin: 3.5mm 0 1.5mm; font-size: 12pt; color: #777; }
-  .doel-titel i { color: var(--blauw); font-size: 13pt; }
-  .doel-titel::after { content: ""; flex: 1; border-bottom: 1px solid #999; margin-left: 6mm; }
-  .doel { font-size: 8.5pt; color: #555; }
-  .foto { position: relative; width: 34mm; height: 43mm; margin-top: 1mm; }
-  .foto img { width: 100%; height: 100%; object-fit: cover; border-radius: 15mm; display: block; }
-  .foto img { border: 1.2mm solid #fff; box-shadow: 0 0 0 .8mm var(--blauw); }
+  /* licht en sterrenstof */
+  .aurora{position:absolute;border-radius:50%;filter:blur(50px);pointer-events:none}
+  .au1{width:120mm;height:90mm;left:-30mm;top:-35mm;background:rgba(79,224,255,.16)}
+  .au2{width:130mm;height:100mm;right:-45mm;top:-20mm;background:rgba(180,92,255,.2)}
+  .au3{width:140mm;height:90mm;right:-50mm;bottom:-50mm;background:rgba(90,168,255,.1)}
+  .stars{position:absolute;inset:0;pointer-events:none;opacity:.55;
+    background-image:radial-gradient(1px 1px at 12% 18%,#fff8,transparent),radial-gradient(1px 1px at 34% 7%,#fff6,transparent),
+      radial-gradient(1px 1px at 58% 22%,#fff5,transparent),radial-gradient(1px 1px at 81% 12%,#fff7,transparent),
+      radial-gradient(1px 1px at 92% 31%,#fff5,transparent),radial-gradient(1px 1px at 7% 44%,#fff4,transparent),
+      radial-gradient(1px 1px at 47% 4%,#fff6,transparent),radial-gradient(1px 1px at 69% 9%,#fff4,transparent)}
+  .page{position:relative;z-index:1;height:297mm;padding:12mm 12mm 10mm;display:flex;flex-direction:column}
 
-  /* Contact */
-  .contact { display: grid; grid-template-columns: 1fr 1fr 1fr 22mm; gap: 1.6mm 5mm; padding: 0 11mm 4mm 13mm; align-items: center; }
-  .contact div { display: flex; align-items: center; gap: 2.2mm; font-size: 8.2pt; color: var(--donker); }
-  .contact i { width: 6mm; height: 6mm; border-radius: 50%; background: #333; color: #fff; display: grid; place-items: center; font-size: 7.5pt; flex: none; }
-  .qr { grid-column: 4; grid-row: 1 / span 3; text-align: center; font-size: 6.2pt; font-style: italic; color: #666; }
-  .qr img { width: 19mm; display: block; margin: 0 auto 1mm; }
+  /* kop */
+  .kop{display:grid;grid-template-columns:1fr 36mm;gap:8mm;align-items:center}
+  .eyebrow{font-size:6.6pt;letter-spacing:.24em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center;gap:6px}
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+  h1{font:200 40pt/.95 var(--display);letter-spacing:-.04em;margin:3mm 0 3.5mm}
+  .accent{background:linear-gradient(100deg,#fff 0%,var(--a1) 45%,var(--a2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .profiel{color:var(--soft);font-size:8.3pt;line-height:1.5;max-width:132mm}
+  .profiel b{color:var(--text);font-weight:500}
+  .foto{position:relative;width:36mm;height:44mm;border-radius:9mm;padding:.7mm;background:var(--grad);box-shadow:0 0 30px -6px rgba(79,224,255,.55)}
+  .foto div{width:100%;height:100%;border-radius:8.4mm;overflow:hidden;background:#070c1d}
+  .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.16);filter:grayscale(1) contrast(1.06) brightness(.95)}
 
-  /* Secties */
-  .band { background: var(--grijs); display: grid; grid-template-columns: 1.55fr 1fr; padding: 2.2mm 11mm 2.2mm 13mm; gap: 6mm; }
-  .sectie-titel { display: flex; align-items: center; gap: 3mm; font-size: 11pt; color: var(--donker); letter-spacing: .4px; }
-  .sectie-titel i { color: var(--blauw); font-size: 12pt; }
-  .kolommen { display: grid; grid-template-columns: 1.55fr 1fr; gap: 6mm; padding: 3mm 11mm 0 13mm; flex: 1; background: linear-gradient(#fff 0 0); }
-  .kader { border: 1px solid var(--lijn); border-radius: 3mm; padding: 3mm 4mm 2mm 4mm; }
-  .item { position: relative; padding-left: 5mm; margin-bottom: 2.6mm; }
-  .item::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 2.2mm; height: 2.2mm; border-radius: 50%; background: var(--blauw); }
-  .item::after { content: ""; position: absolute; left: 1mm; top: 4mm; bottom: -2.6mm; width: 1px; background: var(--lijn); }
-  .item:last-child::after { display: none; }
-  .item-kop { display: flex; justify-content: space-between; gap: 3mm; }
-  .functie { font-weight: 600; font-size: 8.6pt; color: var(--donker); text-transform: uppercase; letter-spacing: .2px; }
-  .bedrijf { font-weight: 500; font-size: 8.4pt; color: #444; }
-  .datum { font-weight: 600; font-size: 8.4pt; color: var(--donker); white-space: nowrap; }
-  .item ul { list-style: none; margin-top: .6mm; }
-  .item li { padding-left: 2.6mm; position: relative; font-size: 7.9pt; }
-  .item li::before { content: "\2022"; position: absolute; left: 0; color: #777; }
-  .opleiding .datum { color: #888; font-weight: 400; }
-  .opleiding .item::before { background: #fff; border: 1.5px solid var(--blauw); }
-  .noot { font-size: 7.6pt; color: #666; margin-top: .5mm; }
+  .contact{display:flex;flex-wrap:wrap;gap:2mm 6mm;margin-top:6mm;padding:3mm 4mm;border-radius:3.5mm;background:var(--panel);border:1px solid var(--edge);align-items:center}
+  .contact span{display:inline-flex;align-items:center;gap:1.8mm;color:var(--text);font-size:7.6pt;white-space:nowrap}
+  .contact .svg{color:var(--a1)}
 
-  /* Onderaan */
-  .onder-band { background: var(--grijs); display: grid; grid-template-columns: 1.25fr 1fr .8fr; gap: 6mm; padding: 2.5mm 11mm 2.5mm 13mm; }
-  .onder { display: grid; grid-template-columns: 1.25fr 1fr .8fr; gap: 6mm; padding: 2.5mm 11mm 0 13mm; background: var(--grijs); height: 100%; }
-  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 4mm; font-size: 8pt; color: #444; }
-  .taal { display: grid; grid-template-columns: 22mm 1fr; align-items: center; margin-bottom: 2.4mm; font-size: 8pt; text-transform: uppercase; }
-  .bolletjes { display: flex; gap: 1mm; }
-  .bolletjes b { width: 6mm; height: 2.2mm; border-radius: 2mm; background: #c4c4c4; }
-  .bolletjes b.aan { background: var(--blauw); }
-  .hobby { list-style: none; border-left: 2px solid #aaa; padding-left: 4mm; font-size: 8pt; text-transform: uppercase; }
-  .hobby li { margin-bottom: 1.6mm; position: relative; }
-  .hobby li::before { content: ""; position: absolute; left: -4mm; top: 50%; width: 2.5mm; border-top: 2px solid #aaa; }
-  .rest { position: absolute; left: 0; right: 0; bottom: 0; top: auto; }
-  .pagina { display: flex; flex-direction: column; height: 297mm; }
-  .vul { flex: 1; background: var(--grijs); }
-  .rechts-titel { display: flex; align-items: center; gap: 2.5mm; font-size: 10pt; color: var(--donker); letter-spacing: .4px;
-                  border-top: 1px solid var(--lijn); padding-top: 2.5mm; margin: 1mm 0 2.2mm; }
-  .rechts-titel i { color: var(--blauw); }
-  .skills { grid-template-columns: 1.35fr 1fr; margin-bottom: 2mm; }
-  .hobby { display: grid; grid-template-columns: 1fr 1fr; border: none; padding: 0; }
-  .hobby li::before { display: none; }
-  .hobby li { padding-left: 3mm; } .hobby li::after { content: ""; position: absolute; left: 0; top: 1.5mm; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--blauw); }
-  .contact { grid-template-columns: 1fr 1fr 1fr 24mm; }
-  .qr { font-size: 6pt; }
-  .contact div { white-space: nowrap; }
-  .contact .qr { white-space: normal; display: block; }
-  .skills { font-size: 7.8pt; }
+  /* kolommen */
+  .cols{display:grid;grid-template-columns:1.62fr 1fr;gap:7mm;margin-top:6mm;flex:1;min-height:0}
+  .label{display:flex;align-items:center;gap:2.5mm;font-size:6.8pt;letter-spacing:.22em;text-transform:uppercase;color:var(--a1);margin-bottom:3mm}
+  .label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--edge),transparent)}
+
+  .lijn{position:relative;padding-left:5mm}
+  .lijn::before{content:"";position:absolute;left:1.1mm;top:1.5mm;bottom:2mm;width:1px;background:linear-gradient(var(--a1),var(--a2) 60%,var(--edge))}
+  .job{position:relative;margin-bottom:3.1mm}
+  .job::before{content:"";position:absolute;left:-5mm;top:1.1mm;width:2.4mm;height:2.4mm;border-radius:50%;background:var(--bg);border:1px solid var(--a1)}
+  .job.nu::before{background:var(--a1);box-shadow:0 0 8px var(--a1)}
+  .job-kop{display:flex;justify-content:space-between;gap:3mm;align-items:baseline}
+  .job h3{font:500 9pt/1.25 var(--display);letter-spacing:-.005em}
+  .when{font-size:7pt;color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .job.nu .when{color:var(--ok)}
+  .org{color:var(--a1);font-size:7.5pt;margin:.3mm 0 .9mm}
+  .job ul{list-style:none}
+  .job li{position:relative;padding-left:3.4mm;color:var(--soft);font-size:7.5pt;line-height:1.42;margin-bottom:.35mm}
+  .job li::before{content:"";position:absolute;left:0;top:.62em;width:2mm;height:1.3px;border-radius:1px;background:var(--grad)}
+
+  .blok{margin-bottom:4.6mm}
+  .opl{margin-bottom:2.2mm}
+  .opl h3{font:500 8.3pt/1.25 var(--display)}
+  .opl p{color:var(--soft);font-size:7.3pt}
+  .opl .when{float:right;margin-left:2mm}
+  .chips{display:flex;flex-wrap:wrap;gap:1.3mm}
+  .chips span{font-size:6.9pt;padding:.9mm 2.2mm;border-radius:99px;border:1px solid var(--edge);color:var(--soft);background:rgba(255,255,255,.03)}
+  .app{display:grid;grid-template-columns:10mm 1fr;gap:2.6mm;align-items:center;margin-bottom:2.4mm}
+  .app img{width:10mm;height:10mm;border-radius:2.4mm;filter:drop-shadow(0 0 6px rgba(79,224,255,.35))}
+  .app h3{font:500 8.2pt/1.2 var(--display)}
+  .app p{color:var(--soft);font-size:7.1pt;line-height:1.35}
+  .app em{font-style:normal;color:var(--ok)}
+  .app .test{color:var(--warn)}
+  .taal{display:grid;grid-template-columns:20mm 1fr;align-items:center;margin-bottom:1.6mm;font-size:7.5pt;color:var(--soft)}
+  .balk{height:1.6mm;border-radius:2mm;background:rgba(255,255,255,.07);overflow:hidden}
+  .balk b{display:block;height:100%;border-radius:2mm;background:var(--grad)}
+  .hobby{display:flex;flex-wrap:wrap;gap:1.3mm 4mm;color:var(--soft);font-size:7.5pt}
+  .hobby span::before{content:"";display:inline-block;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--grad);margin-right:1.6mm;vertical-align:middle}
+
+  .voet{display:flex;align-items:center;justify-content:space-between;gap:6mm;margin-top:3mm;padding-top:3mm;border-top:1px solid var(--edge);color:var(--quiet);font-size:7pt}
+  .qr{display:flex;align-items:center;gap:3mm}
+  .qr div{width:15mm;height:15mm;padding:1.2mm;border-radius:2mm;background:#fff}
+  .qr img{width:100%;height:100%;display:block}
+  .qr b{display:block;color:var(--text);font-weight:500;font-size:7.6pt}
 </style>
 </head>
 <body>
-<div class="pagina">
+<div class="aurora au1"></div><div class="aurora au2"></div><div class="aurora au3"></div><div class="stars"></div>
+<div class="page">
 
-  <section class="kop">
+  <header class="kop">
     <div>
-      <h1>Hallo. Ik ben <span>Jochen Thoelen</span></h1>
-      <div class="doel-titel"><i class="fas fa-id-badge"></i> Professioneel profiel</div>
-      <p class="doel">
-        Mijn IT-carri&egrave;re is ontstaan uit pure passie en doorzettingsvermogen: als hobbyist dompelde ik mezelf onder in IT,
-        na ruim 15 jaar als technieker in hardware, telecom en netwerken. In 2026 rondde ik de opleiding Systeem- en Netwerkbeheer
-        bij VDAB af. Sinds april 2026 werk ik als Medior Beheerder bij Kembit, waar ik klanten ondersteun in Microsoft 365- en Azure-omgevingen.
-        Sinds september 2026 ben ik daarnaast 3 dagen per week via Kembit gedetacheerd bij Vion als Technical Application Manager
-        in het team GIS CCoE, waar ik Windows-servers, SQL Server, back-ups en Azure-diensten beheer in een internationale omgeving.
+      <p class="eyebrow"><i></i>Technical Application Manager &middot; Medior Beheerder</p>
+      <h1>Jochen <span class="accent">Thoelen</span></h1>
+      <p class="profiel">
+        Mijn IT-carri&egrave;re is ontstaan uit passie en doorzettingsvermogen: na ruim 15 jaar als technieker in hardware, telecom
+        en netwerken rondde ik in 2026 de opleiding Systeem- en Netwerkbeheer bij VDAB af. Sinds april 2026 werk ik als
+        <b>Medior Beheerder bij Kembit</b>. Sinds september 2026 ben ik daarnaast 3 dagen per week via Kembit gedetacheerd bij
+        <b>Vion als Technical Application Manager</b> (team GIS CCoE), waar ik Windows-servers, SQL Server, back-ups en Azure
+        beheer in een internationale omgeving.
       </p>
     </div>
-    <div class="foto"><img src="foto.jpg" alt="Jochen Thoelen"></div>
-  </section>
+    <div class="foto"><div><img src="foto.jpg" alt="Jochen Thoelen"></div></div>
+  </header>
 
-  <section class="contact">
-    <div><i class="fas fa-phone"></i> +32 494 44 38 04</div>
-    <div><i class="fas fa-envelope"></i> jochen_thoelen@telenet.be</div>
-    <div><i class="fas fa-location-dot"></i> Heidestraat 6, 3560 Lummen</div>
-    <div class="qr"><img src="qr.svg" alt="QR-code naar de cv-website">Portfolio<br>Scan voor projecten</div>
-    <div><i class="fas fa-calendar"></i> Leuven, 10/04/1986</div>
-    <div><i class="fas fa-flag"></i> Nationaliteit: Belg</div>
-    <div><i class="fas fa-user-group"></i> Wettelijk samenwonend</div>
-    <div><i class="fas fa-id-card"></i> Rijbewijs B</div>
-    <div><i class="fab fa-linkedin-in"></i> LinkedIn: jochen-thoelen</div>
-  </section>
-
-  <div class="band">
-    <div class="sectie-titel"><i class="fas fa-briefcase"></i> WERKERVARING</div>
-    <div class="sectie-titel"><i class="fas fa-graduation-cap"></i> MIJN OPLEIDING</div>
+  <div class="contact">
+    <span><svg class="svg" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+32 494 44 38 04</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg>jochen_thoelen@telenet.be</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>Heidestraat 6, 3560 Lummen</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Leuven, 10/04/1986</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><path d="M6 21V4M6 4h11l-2 4 2 4H6"/></svg>Belg</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg>Wettelijk samenwonend</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><path d="M5 16h14v-4l-2-5H7l-2 5z"/><circle cx="8" cy="16.5" r="1.5"/><circle cx="16" cy="16.5" r="1.5"/></svg>Rijbewijs B</span>
+    <span><svg class="svg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn: jochen-thoelen</span>
   </div>
 
-  <section class="kolommen" style="margin-bottom:6mm">
-    <div class="kader">
-      <div class="item">
-        <div class="item-kop"><div><div class="functie">Technical Application Manager</div><div class="bedrijf">Vion, team GIS CCoE (gedetacheerd via Kembit)</div></div><div class="datum">09/2026 - heden</div></div>
-        <ul>
-          <li>2de lijn voor TOPdesk-incidenten en changes op Windows-servers (Nederland en Duitsland), met T-Systems als servicedesk</li>
-          <li>Active Directory, DHCP, PKI/certificaten, RDS/RemoteApp en printservers; crashanalyse via dumps en eventlogs</li>
-          <li>SQL Server-troubleshooting; back-ups in NetBackup (Cohesity) en MABS/DPM; SCCM-distributiepunten</li>
-          <li>Patching via Azure Update Management, monitoring via Azure Arc en Azure Monitor, Azure Virtual Desktop (MSIX App attach)</li>
-          <li>Exchange hybride: shared mailboxen, mailflow en throttling</li>
-        </ul>
+  <div class="cols">
+    <section>
+      <p class="label">Werkervaring</p>
+      <div class="lijn">
+        <div class="job nu">
+          <div class="job-kop"><h3>Technical Application Manager</h3><span class="when">09/2026 - heden</span></div>
+          <p class="org">Vion, team GIS CCoE (gedetacheerd via Kembit)</p>
+          <ul>
+            <li>2de lijn voor TOPdesk-incidenten en changes op Windows-servers in Nederland en Duitsland, met T-Systems als servicedesk</li>
+            <li>Twee Active Directory-omgevingen: domain controllers, DHCP, PKI/certificaten, RDS/RemoteApp en printservers</li>
+            <li>Crashanalyse via dumps en eventlogs; herstel met DISM/CBS en gerichte patching</li>
+            <li>SQL Server-troubleshooting; back-ups in NetBackup (Cohesity) en MABS/DPM; SCCM-distributiepunten</li>
+            <li>Patching via Azure Update Management; monitoring via Azure Arc en Azure Monitor</li>
+            <li>Azure Virtual Desktop met MSIX App attach; Exchange hybride (mailflow, shared mailboxen)</li>
+          </ul>
+        </div>
+        <div class="job nu">
+          <div class="job-kop"><h3>Medior Beheerder</h3><span class="when">04/2026 - heden</span></div>
+          <p class="org">Kembit</p>
+          <ul>
+            <li>Modern werkplekbeheer voor klanten: Microsoft 365, Azure, Exchange Online en SharePoint</li>
+            <li>Intune en Autopilot, SentinelOne, N-able N-central, ConnectWise, TOPdesk en Azure Backup</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-kop"><h3>ICT Field Engineer</h3><span class="when">2019 - 2024</span></div>
+          <p class="org">Unit-t, Mechelen</p>
+          <ul><li>Gecertificeerd Field Service Engineer ICT voor Dell en HP: herstellingen, upgrades en modificaties van desktops, laptops en servers in een B2B-omgeving</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-kop"><h3>Zelfstandige in bijberoep</h3><span class="when">2020 - 2023</span></div>
+          <p class="org">JT-computers, Linkhout</p>
+          <ul><li>Verkoop en herstellingen van laptops, pc's en accessoires; webdesign voor lokale klanten</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-kop"><h3>Telecom Engineer</h3><span class="when">2011 - 2019</span></div>
+          <p class="org">Janssens Field Services, Antwerpen</p>
+          <ul><li>Telecom engineer Proximus bij particulieren en ProfMarket: VoIP, Cisco- en One Access-routers</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-kop"><h3>PABX / Healthcare IT &amp; Telecom</h3><span class="when">2008 - 2011</span></div>
+          <p class="org">Essec-BNS, Paal-Beringen</p>
+          <ul><li>Telefooncentrales (Alcatel OXO/OXE, Forum) en verpleegoproepsystemen</li></ul>
+        </div>
       </div>
-      <div class="item">
-        <div class="item-kop"><div><div class="functie">Medior Beheerder</div><div class="bedrijf">Kembit</div></div><div class="datum">04/2026 - heden</div></div>
-        <ul>
-          <li>Modern werkplekbeheer voor klanten: Microsoft 365, Azure, Exchange Online en SharePoint</li>
-          <li>Intune en Autopilot, SentinelOne, N-able N-central, ConnectWise en TOPdesk</li>
-        </ul>
+      <div class="blok" style="margin:4mm 0 0">
+        <p class="label">Hobby's</p>
+        <div class="hobby"><span>Gaming</span><span>Software testing</span><span>Voetbal</span><span>Darts</span></div>
       </div>
-      <div class="item">
-        <div class="item-kop"><div><div class="functie">ICT Field Engineer</div><div class="bedrijf">Unit-t / Mechelen</div></div><div class="datum">2019 - 2024</div></div>
-        <ul><li>Gecertificeerd Field Service Engineer ICT voor Dell en HP: herstellingen, upgrades en modificaties van desktops, laptops en servers in een B2B-omgeving</li></ul>
-      </div>
-      <div class="item">
-        <div class="item-kop"><div><div class="functie">Zelfstandige in bijberoep</div><div class="bedrijf">JT-computers / Linkhout</div></div><div class="datum">2020 - 2023</div></div>
-        <ul><li>Verkoop en herstellingen van laptops, pc's en accessoires; webdesign</li></ul>
-      </div>
-      <div class="item">
-        <div class="item-kop"><div><div class="functie">Telecom Engineer</div><div class="bedrijf">Janssens Field Services / Antwerpen</div></div><div class="datum">2011 - 2019</div></div>
-        <ul><li>Telecom engineer Proximus bij particulieren en ProfMarket: VoIP-installaties, Cisco- en One Access-routers</li></ul>
-      </div>
-      <div class="item">
-        <div class="item-kop"><div><div class="functie">PABX / Healthcare IT &amp; Telecom</div><div class="bedrijf">Essec-BNS / Paal-Beringen</div></div><div class="datum">2008 - 2011</div></div>
-        <ul><li>Installatie van telefooncentrales (Alcatel OXO/OXE, Forum) en verpleegoproepsystemen</li></ul>
-      </div>
-    </div>
+    </section>
 
-    <div class="kader opleiding">
-      <div class="item">
-        <div class="item-kop"><div class="functie">Systeem- &amp; Netwerkbeheer</div><div class="datum">2025 - 2026</div></div>
-        <div class="bedrijf">VDAB, Genk (afgerond)</div>
-        <p class="noot">Windows Server, Azure, CCNA, Microsoft 365, PowerShell, VMware, ITIL, Linux</p>
-      </div>
-      <div class="item">
-        <div class="item-kop"><div class="functie">SharePoint Administrator</div><div class="datum">2011</div></div>
-        <div class="bedrijf">Multimedi, Lummen</div>
-        <p class="noot">SharePoint, Windows OS, SQL Server, systeemtools</p>
-      </div>
-      <div class="item">
-        <div class="item-kop"><div class="functie">Specialisatiejaar gastechnieken</div><div class="datum">2005 - 2006</div></div>
-        <div class="bedrijf">Technisch Amandina-Instituut</div>
-      </div>
-      <div class="item">
-        <div class="item-kop"><div class="functie">Verwarmingsinstallaties</div><div class="datum">... - 2005</div></div>
-        <div class="bedrijf">Technisch Amandina-Instituut</div>
+    <aside>
+      <div class="blok">
+        <p class="label">Opleiding</p>
+        <div class="opl"><span class="when">2025 - 2026</span><h3>Systeem- en Netwerkbeheer</h3><p>VDAB, Genk (afgerond)</p></div>
+        <div class="opl"><span class="when">2011</span><h3>SharePoint Administrator</h3><p>Multimedi, Lummen</p></div>
+        <div class="opl"><span class="when">2005 - 2006</span><h3>Specialisatiejaar gastechnieken</h3><p>Technisch Amandina-Instituut</p></div>
+        <div class="opl"><span class="when">... - 2005</span><h3>Verwarmingsinstallaties</h3><p>Technisch Amandina-Instituut</p></div>
       </div>
 
-      <div class="rechts-titel"><i class="fas fa-gears"></i> MIJN SKILLS</div>
-      <div class="skills">
-      <span>Windows Server &amp; Active Directory</span><span>Probleemoplossend</span>
-      <span>Azure (Arc, AVD, Update Mgmt)</span><span>Analytisch</span>
-      <span>Microsoft 365 &amp; Exchange</span><span>Betrouwbaar</span>
-      <span>Intune &amp; Autopilot</span><span>Flexibel</span>
-      <span>SQL Server</span><span>Leergierig</span>
-      <span>Back-up (NetBackup, MABS)</span><span>Systeemverbetering</span>
-      <span>PowerShell &amp; SCCM</span>
-    </div>
-      <div class="rechts-titel"><i class="fas fa-language"></i> TALEN</div>
-      <div>
-      <div class="taal">Nederlands <span class="bolletjes"><b class="aan"></b><b class="aan"></b><b class="aan"></b><b class="aan"></b><b class="aan"></b></span></div>
-      <div class="taal">Engels <span class="bolletjes"><b class="aan"></b><b class="aan"></b><b class="aan"></b><b class="aan"></b><b></b></span></div>
-      <div class="taal">Frans <span class="bolletjes"><b class="aan"></b><b class="aan"></b><b></b><b></b><b></b></span></div>
-    </div>
-      <div class="rechts-titel"><i class="fas fa-headset"></i> HOBBY'S</div>
-      <ul class="hobby"><li>Gaming</li><li>Software testing</li><li>Voetbal</li><li>Darts</li></ul>
-    </div>
-  </section>
+      <div class="blok">
+        <p class="label">Expertise</p>
+        <div class="chips">
+          <span>Windows Server</span><span>Active Directory</span><span>SQL Server</span><span>NetBackup</span><span>MABS / DPM</span>
+          <span>Azure Arc</span><span>Azure Virtual Desktop</span><span>Update Management</span><span>Microsoft 365</span><span>Exchange</span>
+          <span>Intune</span><span>Autopilot</span><span>SCCM</span><span>PKI</span><span>PowerShell</span><span>TOPdesk</span><span>SentinelOne</span>
+        </div>
+      </div>
 
+      <div class="blok">
+        <p class="label">Eigen software</p>
+        <div class="app"><img src="migration-tool.png" alt=""><div><h3>NibeO Migration Tool</h3><p>Server of NAS naar SharePoint. <em>159.000 bestanden en ruim 170 GB overgezet, niets ontbrak.</em></p></div></div>
+        <div class="app"><img src="intune-packager.png" alt=""><div><h3>NibeO Intune Packager</h3><p>Van msi, exe of winget naar een Intune-app. <span class="test">In ontwikkeling.</span></p></div></div>
+      </div>
+
+      <div class="blok">
+        <p class="label">Talen</p>
+        <div class="taal">Nederlands<div class="balk"><b style="width:100%"></b></div></div>
+        <div class="taal">Engels<div class="balk"><b style="width:80%"></b></div></div>
+        <div class="taal">Frans<div class="balk"><b style="width:40%"></b></div></div>
+      </div>
+
+      <div class="blok" style="margin-bottom:0">
+        <p class="label">Sterktes</p>
+        <div class="chips"><span>Probleemoplossend</span><span>Analytisch</span><span>Betrouwbaar</span><span>Flexibel</span><span>Leergierig</span></div>
+      </div>
+
+    </aside>
+  </div>
+
+  <footer class="voet">
+    <div class="qr"><div><img src="qr.svg" alt="QR-code naar de cv-website"></div><p><b>www.cv-jochen-thoelen.be</b>Scan voor het volledige cv en mijn projecten</p></div>
+    <p>Curriculum vitae &middot; november 2026</p>
+  </footer>
 </div>
 </body>
 </html>
