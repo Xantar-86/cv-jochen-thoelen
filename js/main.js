@@ -359,6 +359,7 @@ function initTypingEffect() {
     if (!typingElement) return;
     
     const roles = [
+        'Technical Application Manager',
         'System & Network Administrator',
         'Windows Server Specialist',
         'IT Infrastructure Expert',
