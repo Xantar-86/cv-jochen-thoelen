@@ -127,7 +127,7 @@ h3{font:500 21px/1.3 var(--display);letter-spacing:-.01em;margin-bottom:10px}
 /* ---------- over mij ---------- */
 .about{display:grid;grid-template-columns:5fr 7fr;gap:90px;align-items:center}
 .portrait{aspect-ratio:4/5;border-radius:28px;position:relative;overflow:hidden;border:1px solid var(--edge);background:#070c1d;max-width:440px}
-.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.16);filter:grayscale(1) contrast(1.08) brightness(.92);mix-blend-mode:luminosity;opacity:.92}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:saturate(.9) contrast(1.04) brightness(.96)}
 .portrait::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
   background:radial-gradient(400px 300px at 20% 0%,rgba(79,224,255,.32),transparent 60%),radial-gradient(400px 400px at 90% 100%,rgba(180,92,255,.38),transparent 60%);mix-blend-mode:screen}
 .portrait::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(to bottom,transparent 55%,rgba(3,6,14,.85))}

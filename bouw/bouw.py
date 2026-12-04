@@ -501,7 +501,7 @@ def page(lang):
 <meta property="og:title" content="{t["title"]}">
 <meta property="og:description" content="{t["desc"]}">
 <meta property="og:url" content="{URL}{t["file"] if lang == "en" else ""}">
-<meta property="og:image" content="{URL}img/foto.jpg">
+<meta property="og:image" content="{URL}img/foto.jpg?v=2">
 <meta property="og:locale" content="{t["locale"]}">
 <link rel="alternate" hreflang="nl" href="{URL}">
 <link rel="alternate" hreflang="en" href="{URL}index-en.html">
@@ -511,7 +511,7 @@ def page(lang):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/cinema.css">
+<link rel="stylesheet" href="css/cinema.css?v=2">
 </head>
 <body data-intro-sub="{t["intro_sub"]}">
 <div class="grain" aria-hidden="true"></div>
@@ -552,7 +552,7 @@ def page(lang):
   <section class="section" id="over">
     <div class="wrap">
       <div class="about">
-        <figure class="portrait reveal"><img src="img/foto.jpg" alt="Jochen Thoelen" width="375" height="485" loading="lazy">
+        <figure class="portrait reveal"><img src="img/foto.jpg?v=2" alt="Jochen Thoelen" width="800" height="1000" loading="lazy">
           <figcaption><b>{t["portrait_cap"][0]}</b>{t["portrait_cap"][1]}</figcaption></figure>
         <div class="about-text reveal">
           <p class="label">{t["about_label"]}</p>
